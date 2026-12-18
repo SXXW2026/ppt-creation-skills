@@ -1,0 +1,9 @@
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+gate_result.json
+gate_s3.json
+.DS_Store
+Thumbs.db
